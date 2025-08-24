@@ -1,0 +1,139 @@
+/* src/app/auth/styles/auth-layout.module.css */
+
+.authLayout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.authLayoutMain {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.authLayoutContainer {
+    max-width: 1200px;
+    width: 100%;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.authLayoutBrand {
+    color: white;
+    text-align: center;
+}
+
+.authLayoutLogo {
+    margin-bottom: 2rem;
+}
+
+.authLayoutLogoText {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ffffff, #e0e7ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.authLayoutTitle {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.authLayoutDescription {
+    font-size: 1.125rem;
+    color: #e0e7ff;
+    line-height: 1.6;
+    max-width: 400px;
+    margin: 0 auto 2rem auto;
+}
+
+.authLayoutGuestButton {
+    background-color: transparent;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    padding: 0.75rem 2rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.authLayoutGuestButton:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.authLayoutGuestButton:active {
+    transform: translateY(0);
+}
+
+.authLayoutFormContainer {
+    background: white;
+    border-radius: 1rem;
+    padding: 3rem;
+    box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+    justify-self: center;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .authLayoutMain {
+        padding: 1rem 0;
+    }
+
+    .authLayoutContainer {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 0 1rem;
+    }
+
+    .authLayoutLogoText {
+        font-size: 2rem;
+    }
+
+    .authLayoutTitle {
+        font-size: 1.5rem;
+    }
+
+    .authLayoutDescription {
+        font-size: 1rem;
+    }
+
+    .authLayoutGuestButton {
+        font-size: 0.875rem;
+        padding: 0.625rem 1.5rem;
+    }
+
+    .authLayoutFormContainer {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .authLayoutFormContainer {
+        padding: 1.5rem;
+        margin: 0 1rem;
+    }
+}

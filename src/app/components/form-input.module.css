@@ -1,0 +1,95 @@
+/* src/app/components/form-input.module.css */
+
+.formInput {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.formInputLabel {
+    font-weight: 500;
+    color: #374151;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.formInputRequired {
+    color: #ef4444;
+    font-size: 1rem;
+}
+
+.formInputField {
+    padding: 0.75rem 1rem;
+    border: 2px solid #d1d5db;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    color: #374151;
+    transition: all 0.2s ease;
+    background-color: white;
+}
+
+.formInputField:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.formInputField:disabled {
+    background-color: #f9fafb;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+.formInputFieldError {
+    border-color: #ef4444;
+}
+
+.formInputFieldError:focus {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.formInputError {
+    color: #ef4444;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.formInputHelper {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+/* Animation for error messages */
+.formInputError {
+    animation: slideIn 0.2s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-0.25rem);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 640px) {
+    .formInputField {
+        padding: 0.625rem 0.875rem;
+        font-size: 0.875rem;
+    }
+
+    .formInputLabel {
+        font-size: 0.8125rem;
+    }
+}

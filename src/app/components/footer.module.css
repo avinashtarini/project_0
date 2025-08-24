@@ -1,0 +1,182 @@
+/* src/app/home/styles/footer.module.css */
+
+.footer {
+    background-color: #1f2937;
+    color: #f9fafb;
+    padding: 3rem 0 1rem;
+}
+
+.footerContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.footerContent {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 4rem;
+    margin-bottom: 3rem;
+}
+
+.footerBrand {
+    max-width: 400px;
+}
+
+.footerLogo {
+    margin-bottom: 1.5rem;
+}
+
+.footerLogoText {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+.footerDescription {
+    font-size: 1rem;
+    color: #d1d5db;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.footerSocial {
+    display: flex;
+    gap: 1rem;
+}
+
+.footerSocialLink {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 0.875rem;
+    padding: 0.5rem;
+    border-radius: 0.375rem;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+.footerSocialLink:hover {
+    color: #60a5fa;
+    background-color: #374151;
+}
+
+.footerSections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.footerSection {}
+
+.footerSectionTitle {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #f9fafb;
+    margin-bottom: 1rem;
+}
+
+.footerLinks {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footerLinks li {
+    margin-bottom: 0.5rem;
+}
+
+.footerLink {
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.3s ease;
+}
+
+.footerLink:hover {
+    color: #60a5fa;
+}
+
+.footerContact {}
+
+.footerContactItem {
+    font-size: 0.875rem;
+    color: #d1d5db;
+    margin-bottom: 0.75rem;
+    line-height: 1.5;
+}
+
+.footerBottom {
+    border-top: 1px solid #374151;
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footerCopyright {
+    color: #9ca3af;
+    font-size: 0.875rem;
+}
+
+.footerLegal {
+    display: flex;
+    gap: 2rem;
+}
+
+.footerLegalLink {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.3s ease;
+}
+
+.footerLegalLink:hover {
+    color: #60a5fa;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .footer {
+        padding: 2rem 0 1rem;
+    }
+
+    .footerContainer {
+        padding: 0 1rem;
+    }
+
+    .footerContent {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .footerSections {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .footerSocial {
+        flex-wrap: wrap;
+    }
+
+    .footerBottom {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footerLegal {
+        gap: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .footerSections {
+        grid-template-columns: 1fr;
+    }
+
+    .footerLegal {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
